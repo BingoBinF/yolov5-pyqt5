@@ -1,3 +1,5 @@
+
+
 ## 基于YOLOV5的目标检测系统
 >2023年智能制造系统课设作业
 
@@ -107,4 +109,4 @@ if self.state:
 - https://blog.csdn.net/qq_39740357/article/details/125149010
 - https://blog.csdn.net/zcblcz/article/details/121508369
 - https://zhuanlan.zhihu.com/p/658876215
-- https://blog.csdn.net/m0_58508552/article/details/126196795?csdn_share_tail=%7B%22type%22%3A%22blog%22%2C%22rType%22%3A%22article%22%2C%22
+- https://blog.csdn.net/m0_58508552/article/details/126196795
